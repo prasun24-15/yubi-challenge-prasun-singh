@@ -44,9 +44,8 @@ about 6 s on the dev machine, well inside the 3-minute limit. Outputs go to
 | Demo + dashboard | `python run.py --serve`, then open http://127.0.0.1:8080 |
 | Docker + dashboard | `docker run --rm -p 8080:8080 voxwarden python run.py --serve --host 0.0.0.0` |
 
-> The Dockerfile could **not** be built on the development machine (Docker
-> isn't installed there). `python run.py` was verified from a fresh clone in
-> a clean virtual environment. See "Verification status" below.
+> Docker isn't installed on the development machine, so `docker build`, `docker run` and the tests
+> inside the image were verified on Linux by [GitHub Actions CI](https://github.com/prasun24-15/yubi-challenge-prasun-singh/actions/runs/47586423848). See "Verification status" below.
 
 ## Auditing your own calls (out-of-sample data)
 
@@ -218,8 +217,8 @@ docs/                             ARCHITECTURE.md, BENCHMARKS.md, COMPLIANCE_CHE
 | `python run.py` from a fresh clone in a clean venv | verified on Windows 11 / Python 3.10.11 |
 | Test suite | passes locally (see SUBMISSION §5 for counts) |
 | `pip install --require-hashes -r requirements-dev.txt` | verified in a clean venv |
-| `docker build` / `docker run` | **not verified** (Docker unavailable on the dev machine) |
-| Linux execution | not verified locally; the code is pure-stdlib and platform-neutral |
+| `docker build` / `docker run` / tests in image | verified on Linux by [CI run 47586423848](https://github.com/prasun24-15/yubi-challenge-prasun-singh/actions/runs/47586423848) (commit 23bab4e) |
+| Linux: `python run.py` + tests on Python 3.10 and 3.12 | verified by the same [CI run](https://github.com/prasun24-15/yubi-challenge-prasun-singh/actions/runs/47586423848) |
 
 ## Known limitations
 
