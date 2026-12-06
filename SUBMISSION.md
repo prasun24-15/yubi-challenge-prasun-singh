@@ -2,7 +2,7 @@
 **Candidate Name:** Prasun Singh
 **Institution & Roll Identifier:** VIT Chennai | 23BRS1117
 **GitHub Repository Link:** https://github.com/prasun24-15/yubi-challenge-prasun-singh
-**Target Commit Hash:** COMMIT_SHA_TBD
+**Target Commit Hash:** b070b2f203d7d33d1a5257629f396609867611f5
 
 ### 1. Problem Definition
 Continuously audit voice agents making 100,000 calls/day against regulatory, privacy and conduct policies, from an unreliable event stream (duplicated, reordered, late, missing). Every call gets a defensible verdict with evidence, and a call that wasn't fully seen is never certified.
