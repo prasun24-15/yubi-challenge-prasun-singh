@@ -15,7 +15,7 @@ Continuously audit voice agents making 100,000 calls/day against regulatory, pri
 
 Trade-off: deterministic monitors + local classifier instead of an LLM judge. Reproducible, property-testable, free, microseconds per event. Cost: weaker semantic detection, partly routed to humans by the uncertainty band.
 
-### 3. User Interface Design
+### 3. User Interface Design wherever applicable
 Local read-only dashboard: KPIs, per-policy counts, alert feed, call search, call detail (finding → highlighted transcript line), review queue, system health. Strict CSP, server-side redaction.
 
 ### 4. System Architecture & Technical Approach
@@ -51,7 +51,7 @@ In-memory amendment buffers trade RAM for exactness (bounded); n-gram model trad
 
 At 10× (1M calls/day ≈ 12 calls/s) compute is not the limit. Bottlenecks: (1) single audit writer → per-shard chains + periodic Merkle root; (2) in-memory amendment/ledger state → embedded KV spill; (3) process-local routing → Kafka partitioned by `customer_id`, offsets committed after persistence (dedupe makes redelivery safe). Quality bottleneck: the classifier → fine-tuned small transformer on real labelled transcripts, LLM adjudicator only for REVIEW.
 
-### 8. AI Assistance Audit Log
+### 8. AI Assistance Audit Log (Mandatory)
 Tool: Claude Code (Claude Opus 5.5) generated most code, tests and docs from my specification. Genuine flaws, caught by measurement/tests (details: `docs/DEVLOG.md`):
 - Thresholds fitted on a one-family validation split → held-out recall 0.00; fixed with family-level OOF CV, F0.5.
 - Normaliser mapped `!`→`i` ("threat!!"→"threatii"); caught by unit test.

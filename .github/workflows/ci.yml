@@ -1,0 +1,47 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  python:
+    name: one-command run + tests (Python ${{ matrix.python }}, Linux)
+    runs-on: ubuntu-22.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: One-command run (no dependencies), 3-minute budget
+        run: |
+          start=$(date +%s)
+          timeout 180 python run.py
+          echo "python run.py took $(( $(date +%s) - start ))s"
+          test -s out/reports.jsonl
+          python run.py verify-audit out/audit_log.jsonl
+      - name: Install hash-locked test dependencies
+        run: pip install --require-hashes -r requirements-dev.txt
+      - name: Test suite
+        run: python -m pytest -o addopts="" -q
+
+  docker:
+    name: docker build + docker run + tests in image
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t voxwarden .
+      - name: Run image (3-minute budget)
+        run: |
+          start=$(date +%s)
+          timeout 180 docker run --rm voxwarden
+          echo "docker run took $(( $(date +%s) - start ))s"
+      - name: Tests inside the image
+        run: docker run --rm voxwarden python -m pytest -o addopts="" -q

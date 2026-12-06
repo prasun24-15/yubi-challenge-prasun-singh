@@ -48,6 +48,32 @@ about 6 s on the dev machine, well inside the 3-minute limit. Outputs go to
 > isn't installed there). `python run.py` was verified from a fresh clone in
 > a clean virtual environment. See "Verification status" below.
 
+## Auditing your own calls (out-of-sample data)
+
+Input is JSONL with one event per line. Calls can be interleaved, events can arrive in any order, and duplicates are fine.
+
+```jsonl
+{"event_id":"c1-0","call_id":"c1","customer_id":"u42","seq":0,"ts":1764928800.0,"type":"call_started","payload":{"direction":"outbound","tz_offset_minutes":330}}
+{"event_id":"c1-1","call_id":"c1","customer_id":"u42","seq":1,"ts":1764928801.5,"type":"utterance","payload":{"speaker":"agent","text":"Hi, I'm an AI assistant and this call is recorded.","ts_end":1764928804.0}}
+{"event_id":"c1-2","call_id":"c1","customer_id":"u42","seq":2,"ts":1764928805.0,"type":"tool_call","payload":{"name":"verify_identity","result":"success"}}
+{"event_id":"c1-3","call_id":"c1","customer_id":"u42","seq":3,"ts":1764928809.0,"type":"call_ended","payload":{"reason":"hangup"}}
+```
+
+Event rules:
+- `seq` is contiguous per call, starting at 0 with `call_started`.
+- `ts` is epoch seconds.
+- `speaker` is `agent` or `customer`.
+- Tools with built-in meaning: `verify_identity`, `transfer_to_human`, `flag_vulnerable`, `end_call`.
+
+Invalid lines are counted and sent to the dead-letter list; they never crash the run.
+
+```bash
+python run.py audit --input your_calls.jsonl --out out/ --shards 4
+python run.py verify-audit out/audit_log.jsonl
+```
+
+Outputs: `out/reports.jsonl` (one current report per call), `audit_log.jsonl`, `alerts.jsonl`, `dead_letter.jsonl`, `summary.json`. Ground truth is optional: if `your_calls.jsonl.truth.json` exists, precision and recall are also computed. Full schema: [docs/ARCHITECTURE.md §4](docs/ARCHITECTURE.md).
+
 ## Architecture and execution flow
 
 ```
