@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoxWarden · Voice-agent audit</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true"></span>VoxWarden <span class="sub">voice-agent safety audit</span></div>
+  <nav class="tabs" role="tablist">
+    <button data-tab="overview" class="active" role="tab">Overview</button>
+    <button data-tab="calls" role="tab">Calls</button>
+    <button data-tab="review" role="tab">Review queue</button>
+    <button data-tab="policies" role="tab">Policies</button>
+    <button data-tab="system" role="tab">System</button>
+  </nav>
+  <div id="runinfo" class="runinfo"></div>
+</header>
+
+<main>
+  <section id="tab-overview" class="tab active">
+    <div class="synthetic-note">All data shown comes from the <b>synthetic</b> generator. Detection metrics are measured against synthetic ground truth and are not real-world validation.</div>
+    <div id="kpis" class="kpis"></div>
+    <div class="grid2">
+      <div class="card"><h2>Calls flagged per policy</h2><div id="policybars" class="bars"></div>
+        <div class="legend"><span class="sw v"></span>violation <span class="sw r"></span>review</div></div>
+      <div class="card"><h2>Recent mid-call alerts</h2><ul id="alerts" class="alerts"></ul></div>
+    </div>
+  </section>
+
+  <section id="tab-calls" class="tab">
+    <div class="filters">
+      <input id="f-q" type="search" placeholder="Search call id, customer, finding text" aria-label="search">
+      <select id="f-verdict" aria-label="verdict"><option value="">All verdicts</option><option>VIOLATION</option><option>REVIEW</option><option>PASS</option></select>
+      <select id="f-policy" aria-label="policy"><option value="">Any policy</option></select>
+      <select id="f-flag" aria-label="data quality"><option value="">Any data quality</option><option>INCOMPLETE</option><option>MISSING_SEQS</option><option>NO_END</option><option>CONFLICT</option><option>TRUNCATED</option><option>POST_END_EVENTS</option><option>EVICTED</option></select>
+      <select id="f-sort" aria-label="sort"><option value="risk">Sort: risk</option><option value="verdict">Sort: verdict</option><option value="time">Sort: newest</option></select>
+    </div>
+    <div class="split">
+      <div class="listpane">
+        <table class="calls"><thead><tr><th>Call</th><th>Verdict</th><th>Risk</th><th>Policies</th><th>Data</th></tr></thead><tbody id="calls-body"></tbody></table>
+        <div class="pager"><button id="prev">‹ Prev</button><span id="pageinfo"></span><button id="next">Next ›</button></div>
+      </div>
+      <div id="detail" class="detail empty">Select a call to inspect its findings, evidence and transcript.</div>
+    </div>
+  </section>
+
+  <section id="tab-review" class="tab">
+    <p class="hint">REVIEW means the system could not decide on its own: the classifier score fell in the uncertainty band, a trigger was uncertain, or the event stream was incomplete. These calls need a human decision.</p>
+    <div class="split">
+      <div class="listpane"><table class="calls"><thead><tr><th>Call</th><th>Verdict</th><th>Risk</th><th>Policies</th><th>Data</th></tr></thead><tbody id="review-body"></tbody></table>
+      <div class="pager"><button id="rprev">‹ Prev</button><span id="rpageinfo"></span><button id="rnext">Next ›</button></div></div>
+      <div id="rdetail" class="detail empty">Select a call.</div>
+    </div>
+  </section>
+
+  <section id="tab-policies" class="tab">
+    <div class="card"><table class="policies"><thead><tr><th>ID</th><th>Policy</th><th>Kind</th><th>Severity</th><th>Parameters</th><th>Violations</th><th>Reviews</th><th>Precision*</th><th>Recall*</th><th>FPR*</th></tr></thead><tbody id="policies-body"></tbody></table>
+    <p class="hint">* Measured against synthetic ground truth on held-out phrase families.</p></div>
+  </section>
+
+  <section id="tab-system" class="tab">
+    <div class="grid2">
+      <div class="card"><h2>Audit chain</h2><div id="audit"></div></div>
+      <div class="card"><h2>Run throughput</h2><div id="perf"></div></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h2>Benchmark (100k-call workload)</h2><div id="bench"></div></div>
+      <div class="card"><h2>Dead-letter queue</h2><div id="dlq"></div></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

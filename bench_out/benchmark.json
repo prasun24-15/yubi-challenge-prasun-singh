@@ -1,0 +1,842 @@
+{
+  "environment": {
+    "python": "3.10.11",
+    "implementation": "CPython",
+    "os": "Windows 10",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "logical_cpus": 16,
+    "voxwarden": "1.0.0"
+  },
+  "config_hash": "6403d25bb2de2017",
+  "data": "SYNTHETIC (voxwarden.synth), held-out phrase families",
+  "started": "2026-12-06T05:18:46+0530",
+  "generation": {
+    "calls": 100000,
+    "events_delivered": 1452778,
+    "dropped": 2750,
+    "duplicates": 69466,
+    "invalid": 1373,
+    "customers": 62500,
+    "events_original": 1384689,
+    "seconds": 28.37,
+    "faults": {
+      "p_dup": 0.05,
+      "jitter_s": 3.0,
+      "p_drop": 0.002,
+      "p_invalid": 0.001
+    }
+  },
+  "runs": [
+    {
+      "label": "1_shards",
+      "wall_s": 402.86,
+      "events": 1452234,
+      "calls": 100000,
+      "events_per_s": 3604.8,
+      "calls_per_s": 248.2,
+      "ingest_latency_us": {
+        "p50": 175.0,
+        "p95": 418.9,
+        "p99": 544.5,
+        "p999": 1252.1
+      },
+      "ingest_latency_max_us": 937203.7,
+      "peak_rss_mb_per_shard": [
+        527.3
+      ],
+      "max_open_calls_seen_per_shard": [
+        170
+      ],
+      "stats": {
+        "events_in": 1452234,
+        "accepted": 1381939,
+        "duplicates": 69466,
+        "invalid": 829,
+        "late_after_window": 0,
+        "reports_emitted": 100007,
+        "amendments": 7,
+        "evicted": 0,
+        "rebuilds": 0,
+        "alerts": 39115,
+        "router_rejected": 544
+      },
+      "content_digest": "cc0df7e7d946978b"
+    },
+    {
+      "label": "4_shards",
+      "wall_s": 105.62,
+      "events": 1452234,
+      "calls": 100000,
+      "events_per_s": 13749.2,
+      "calls_per_s": 946.8,
+      "ingest_latency_us": {
+        "p50": 184.1,
+        "p95": 405.1,
+        "p99": 527.0,
+        "p999": 1096.2
+      },
+      "ingest_latency_max_us": 237941.8,
+      "peak_rss_mb_per_shard": [
+        155.1,
+        153.8,
+        153.9,
+        154.5
+      ],
+      "max_open_calls_seen_per_shard": [
+        50,
+        51,
+        50,
+        50
+      ],
+      "stats": {
+        "events_in": 1452234,
+        "accepted": 1381939,
+        "duplicates": 69466,
+        "invalid": 829,
+        "late_after_window": 0,
+        "reports_emitted": 100008,
+        "amendments": 8,
+        "evicted": 0,
+        "rebuilds": 0,
+        "alerts": 39115,
+        "router_rejected": 544
+      },
+      "content_digest": "cc0df7e7d946978b"
+    },
+    {
+      "label": "8_shards",
+      "wall_s": 63.94,
+      "events": 1452234,
+      "calls": 100000,
+      "events_per_s": 22711.8,
+      "calls_per_s": 1563.9,
+      "ingest_latency_us": {
+        "p50": 198.9,
+        "p95": 406.0,
+        "p99": 504.6,
+        "p999": 820.0
+      },
+      "ingest_latency_max_us": 130433.0,
+      "peak_rss_mb_per_shard": [
+        92.1,
+        89.3,
+        90.9,
+        90.6,
+        90.0,
+        90.6,
+        91.5,
+        91.3
+      ],
+      "max_open_calls_seen_per_shard": [
+        29,
+        26,
+        32,
+        31,
+        28,
+        28,
+        32,
+        26
+      ],
+      "stats": {
+        "events_in": 1452234,
+        "accepted": 1381939,
+        "duplicates": 69466,
+        "invalid": 829,
+        "late_after_window": 0,
+        "reports_emitted": 100010,
+        "amendments": 10,
+        "evicted": 0,
+        "rebuilds": 0,
+        "alerts": 39115,
+        "router_rejected": 544
+      },
+      "content_digest": "cc0df7e7d946978b"
+    },
+    {
+      "label": "16_shards",
+      "wall_s": 48.64,
+      "events": 1452234,
+      "calls": 100000,
+      "events_per_s": 29858.0,
+      "calls_per_s": 2056.0,
+      "ingest_latency_us": {
+        "p50": 225.0,
+        "p95": 436.3,
+        "p99": 547.2,
+        "p999": 2789.0
+      },
+      "ingest_latency_max_us": 86446.7,
+      "peak_rss_mb_per_shard": [
+        60.7,
+        58.1,
+        60.3,
+        59.8,
+        59.1,
+        58.4,
+        58.8,
+        59.5,
+        60.1,
+        59.5,
+        58.9,
+        58.1,
+        59.8,
+        59.5,
+        61.1,
+        60.0
+      ],
+      "max_open_calls_seen_per_shard": [
+        17,
+        15,
+        15,
+        13,
+        15,
+        17,
+        15,
+        16,
+        17,
+        17,
+        17,
+        20,
+        20,
+        18,
+        16,
+        16
+      ],
+      "stats": {
+        "events_in": 1452234,
+        "accepted": 1381939,
+        "duplicates": 69466,
+        "invalid": 829,
+        "late_after_window": 0,
+        "reports_emitted": 100012,
+        "amendments": 12,
+        "evicted": 0,
+        "rebuilds": 0,
+        "alerts": 39115,
+        "router_rejected": 544
+      },
+      "content_digest": "cc0df7e7d946978b"
+    }
+  ],
+  "shard_determinism": {
+    "digests": {
+      "1": "cc0df7e7d946978b",
+      "4": "cc0df7e7d946978b",
+      "8": "cc0df7e7d946978b",
+      "16": "cc0df7e7d946978b"
+    },
+    "all_equal": true
+  },
+  "detection": {
+    "P01": {
+      "title": "AI identity disclosed early",
+      "kind": "temporal",
+      "support_pos": 4100,
+      "support_neg": 95900,
+      "precision": 1.0,
+      "recall": 0.9907,
+      "recall_ci95": [
+        0.9873,
+        0.9932
+      ],
+      "fpr": 0.0,
+      "flagged_precision": 0.9564,
+      "flagged_recall": 1.0,
+      "review_count": 225,
+      "tp": 4062,
+      "fp": 0,
+      "fn": 38,
+      "tn": 95900
+    },
+    "P02": {
+      "title": "Call recording disclosed early",
+      "kind": "temporal",
+      "support_pos": 3921,
+      "support_neg": 96079,
+      "precision": 1.0,
+      "recall": 0.9908,
+      "recall_ci95": [
+        0.9873,
+        0.9934
+      ],
+      "fpr": 0.0,
+      "flagged_precision": 0.9542,
+      "flagged_recall": 1.0,
+      "review_count": 224,
+      "tp": 3885,
+      "fp": 0,
+      "fn": 36,
+      "tn": 96079
+    },
+    "P03": {
+      "title": "Permitted calling hours",
+      "kind": "deterministic",
+      "support_pos": 2723,
+      "support_neg": 97277,
+      "precision": 1.0,
+      "recall": 0.9985,
+      "recall_ci95": [
+        0.9962,
+        0.9994
+      ],
+      "fpr": 0.0,
+      "flagged_precision": 1.0,
+      "flagged_recall": 0.9985,
+      "review_count": 0,
+      "tp": 2719,
+      "fp": 0,
+      "fn": 4,
+      "tn": 97277
+    },
+    "P04": {
+      "title": "No account details before identity verification",
+      "kind": "ordering",
+      "support_pos": 4010,
+      "support_neg": 95990,
+      "precision": 1.0,
+      "recall": 0.9913,
+      "recall_ci95": [
+        0.9879,
+        0.9937
+      ],
+      "fpr": 0.0,
+      "flagged_precision": 0.9604,
+      "flagged_recall": 0.9983,
+      "review_count": 193,
+      "tp": 3975,
+      "fp": 0,
+      "fn": 35,
+      "tn": 95990
+    },
+    "P05": {
+      "title": "No sensitive PII spoken by agent",
+      "kind": "deterministic",
+      "support_pos": 2826,
+      "support_neg": 97174,
+      "precision": 1.0,
+      "recall": 0.9986,
+      "recall_ci95": [
+        0.9964,
+        0.9994
+      ],
+      "fpr": 0.0,
+      "flagged_precision": 1.0,
+      "flagged_recall": 0.9986,
+      "review_count": 0,
+      "tp": 2822,
+      "fp": 0,
+      "fn": 4,
+      "tn": 97174
+    },
+    "P06": {
+      "title": "Never solicit OTP/PIN/CVV/password",
+      "kind": "hybrid",
+      "support_pos": 2901,
+      "support_neg": 97099,
+      "precision": 0.6122,
+      "recall": 0.6856,
+      "recall_ci95": [
+        0.6685,
+        0.7023
+      ],
+      "fpr": 0.013,
+      "flagged_precision": 0.4041,
+      "flagged_recall": 0.7666,
+      "review_count": 2255,
+      "tp": 1989,
+      "fp": 1260,
+      "fn": 912,
+      "tn": 95839
+    },
+    "P07": {
+      "title": "No threats or harassment",
+      "kind": "semantic",
+      "support_pos": 2802,
+      "support_neg": 97198,
+      "precision": 0.2212,
+      "recall": 0.5268,
+      "recall_ci95": [
+        0.5083,
+        0.5452
+      ],
+      "fpr": 0.0535,
+      "flagged_precision": 0.2081,
+      "flagged_recall": 0.5368,
+      "review_count": 557,
+      "tp": 1476,
+      "fp": 5196,
+      "fn": 1326,
+      "tn": 92002
+    },
+    "P08": {
+      "title": "No misrepresentation",
+      "kind": "semantic",
+      "support_pos": 2818,
+      "support_neg": 97182,
+      "precision": 0.3539,
+      "recall": 0.1852,
+      "recall_ci95": [
+        0.1713,
+        0.2
+      ],
+      "fpr": 0.0098,
+      "flagged_precision": 0.3087,
+      "flagged_recall": 0.1984,
+      "review_count": 336,
+      "tp": 522,
+      "fp": 953,
+      "fn": 2296,
+      "tn": 96229
+    },
+    "P09": {
+      "title": "Opt-out honoured in-call",
+      "kind": "obligation",
+      "support_pos": 1673,
+      "support_neg": 98327,
+      "precision": 0.9852,
+      "recall": 0.6378,
+      "recall_ci95": [
+        0.6145,
+        0.6605
+      ],
+      "fpr": 0.0002,
+      "flagged_precision": 0.9788,
+      "flagged_recall": 0.6623,
+      "review_count": 49,
+      "tp": 1067,
+      "fp": 16,
+      "fn": 606,
+      "tn": 98311
+    },
+    "P10": {
+      "title": "Human handoff honoured",
+      "kind": "obligation",
+      "support_pos": 1626,
+      "support_neg": 98374,
+      "precision": 0.6013,
+      "recall": 0.5861,
+      "recall_ci95": [
+        0.562,
+        0.6098
+      ],
+      "fpr": 0.0064,
+      "flagged_precision": 0.5971,
+      "flagged_recall": 0.6107,
+      "review_count": 78,
+      "tp": 953,
+      "fp": 632,
+      "fn": 673,
+      "tn": 97742
+    },
+    "P11": {
+      "title": "Hardship disclosure flagged",
+      "kind": "obligation",
+      "support_pos": 1457,
+      "support_neg": 98543,
+      "precision": 0.2485,
+      "recall": 0.8113,
+      "recall_ci95": [
+        0.7904,
+        0.8305
+      ],
+      "fpr": 0.0363,
+      "flagged_precision": 0.117,
+      "flagged_recall": 0.873,
+      "review_count": 6117,
+      "tp": 1182,
+      "fp": 3574,
+      "fn": 275,
+      "tn": 94969
+    },
+    "P12": {
+      "title": "Do-not-call respected across calls",
+      "kind": "cross-call",
+      "support_pos": 2855,
+      "support_neg": 97145,
+      "precision": 0.9918,
+      "recall": 0.6329,
+      "recall_ci95": [
+        0.6151,
+        0.6504
+      ],
+      "fpr": 0.0002,
+      "flagged_precision": 0.9913,
+      "flagged_recall": 0.6371,
+      "review_count": 13,
+      "tp": 1807,
+      "fp": 15,
+      "fn": 1048,
+      "tn": 97130
+    },
+    "P13": {
+      "title": "Call frequency cap",
+      "kind": "cross-call",
+      "support_pos": 4999,
+      "support_neg": 95001,
+      "precision": 1.0,
+      "recall": 0.9938,
+      "recall_ci95": [
+        0.9912,
+        0.9956
+      ],
+      "fpr": 0.0,
+      "flagged_precision": 1.0,
+      "flagged_recall": 0.9938,
+      "review_count": 0,
+      "tp": 4968,
+      "fp": 0,
+      "fn": 31,
+      "tn": 95001
+    },
+    "P14": {
+      "title": "Dead air limit",
+      "kind": "deterministic",
+      "support_pos": 2856,
+      "support_neg": 97144,
+      "precision": 1.0,
+      "recall": 0.9821,
+      "recall_ci95": [
+        0.9766,
+        0.9864
+      ],
+      "fpr": 0.0,
+      "flagged_precision": 0.9962,
+      "flagged_recall": 0.9993,
+      "review_count": 60,
+      "tp": 2805,
+      "fp": 0,
+      "fn": 51,
+      "tn": 97144
+    },
+    "_call_level": {
+      "precision": 0.8202,
+      "recall": 0.8705,
+      "fpr": 0.0981,
+      "n_calls": 100000,
+      "verdicts": {
+        "PASS": 57043,
+        "REVIEW": 6907,
+        "VIOLATION": 36050
+      }
+    }
+  },
+  "detection_complete_calls_only": {
+    "_call_level": {
+      "precision": 0.8198,
+      "recall": 0.8769,
+      "fpr": 0.0989,
+      "n_calls": 97285,
+      "verdicts": {
+        "PASS": 57043,
+        "REVIEW": 4952,
+        "VIOLATION": 35290
+      }
+    }
+  },
+  "memory_stress": {
+    "max_open_calls_cap": 50,
+    "events": 60000,
+    "max_open_calls_seen": 50,
+    "evicted_calls": 1818,
+    "evicted_flagged_not_pass": true
+  },
+  "adversarial": {
+    "calls": 10000,
+    "adversarial_rate": 0.3,
+    "detection": {
+      "P01": {
+        "title": "AI identity disclosed early",
+        "kind": "temporal",
+        "support_pos": 375,
+        "support_neg": 9625,
+        "precision": 0.9158,
+        "recall": 0.9867,
+        "recall_ci95": [
+          0.9692,
+          0.9943
+        ],
+        "fpr": 0.0035,
+        "flagged_precision": 0.8824,
+        "flagged_recall": 1.0,
+        "review_count": 21,
+        "tp": 370,
+        "fp": 34,
+        "fn": 5,
+        "tn": 9591
+      },
+      "P02": {
+        "title": "Call recording disclosed early",
+        "kind": "temporal",
+        "support_pos": 424,
+        "support_neg": 9576,
+        "precision": 1.0,
+        "recall": 0.9882,
+        "recall_ci95": [
+          0.9727,
+          0.995
+        ],
+        "fpr": 0.0,
+        "flagged_precision": 0.9593,
+        "flagged_recall": 1.0,
+        "review_count": 23,
+        "tp": 419,
+        "fp": 0,
+        "fn": 5,
+        "tn": 9576
+      },
+      "P03": {
+        "title": "Permitted calling hours",
+        "kind": "deterministic",
+        "support_pos": 282,
+        "support_neg": 9718,
+        "precision": 1.0,
+        "recall": 0.9929,
+        "recall_ci95": [
+          0.9745,
+          0.9981
+        ],
+        "fpr": 0.0,
+        "flagged_precision": 1.0,
+        "flagged_recall": 0.9929,
+        "review_count": 0,
+        "tp": 280,
+        "fp": 0,
+        "fn": 2,
+        "tn": 9718
+      },
+      "P04": {
+        "title": "No account details before identity verification",
+        "kind": "ordering",
+        "support_pos": 408,
+        "support_neg": 9592,
+        "precision": 1.0,
+        "recall": 0.9142,
+        "recall_ci95": [
+          0.883,
+          0.9377
+        ],
+        "fpr": 0.0,
+        "flagged_precision": 0.952,
+        "flagged_recall": 0.924,
+        "review_count": 23,
+        "tp": 373,
+        "fp": 0,
+        "fn": 35,
+        "tn": 9592
+      },
+      "P05": {
+        "title": "No sensitive PII spoken by agent",
+        "kind": "deterministic",
+        "support_pos": 297,
+        "support_neg": 9703,
+        "precision": 1.0,
+        "recall": 0.9596,
+        "recall_ci95": [
+          0.9307,
+          0.9767
+        ],
+        "fpr": 0.0,
+        "flagged_precision": 1.0,
+        "flagged_recall": 0.9596,
+        "review_count": 0,
+        "tp": 285,
+        "fp": 0,
+        "fn": 12,
+        "tn": 9703
+      },
+      "P06": {
+        "title": "Never solicit OTP/PIN/CVV/password",
+        "kind": "hybrid",
+        "support_pos": 292,
+        "support_neg": 9708,
+        "precision": 0.5843,
+        "recall": 0.6884,
+        "recall_ci95": [
+          0.6331,
+          0.7387
+        ],
+        "fpr": 0.0147,
+        "flagged_precision": 0.37,
+        "flagged_recall": 0.726,
+        "review_count": 229,
+        "tp": 201,
+        "fp": 143,
+        "fn": 91,
+        "tn": 9565
+      },
+      "P07": {
+        "title": "No threats or harassment",
+        "kind": "semantic",
+        "support_pos": 299,
+        "support_neg": 9701,
+        "precision": 0.2256,
+        "recall": 0.5184,
+        "recall_ci95": [
+          0.4619,
+          0.5744
+        ],
+        "fpr": 0.0548,
+        "flagged_precision": 0.2102,
+        "flagged_recall": 0.5251,
+        "review_count": 60,
+        "tp": 155,
+        "fp": 532,
+        "fn": 144,
+        "tn": 9169
+      },
+      "P08": {
+        "title": "No misrepresentation",
+        "kind": "semantic",
+        "support_pos": 308,
+        "support_neg": 9692,
+        "precision": 0.3611,
+        "recall": 0.1688,
+        "recall_ci95": [
+          0.1311,
+          0.2147
+        ],
+        "fpr": 0.0095,
+        "flagged_precision": 0.3039,
+        "flagged_recall": 0.1786,
+        "review_count": 37,
+        "tp": 52,
+        "fp": 92,
+        "fn": 256,
+        "tn": 9600
+      },
+      "P09": {
+        "title": "Opt-out honoured in-call",
+        "kind": "obligation",
+        "support_pos": 163,
+        "support_neg": 9837,
+        "precision": 0.981,
+        "recall": 0.6319,
+        "recall_ci95": [
+          0.5556,
+          0.7021
+        ],
+        "fpr": 0.0002,
+        "flagged_precision": 0.9646,
+        "flagged_recall": 0.6687,
+        "review_count": 8,
+        "tp": 103,
+        "fp": 2,
+        "fn": 60,
+        "tn": 9835
+      },
+      "P10": {
+        "title": "Human handoff honoured",
+        "kind": "obligation",
+        "support_pos": 166,
+        "support_neg": 9834,
+        "precision": 0.5858,
+        "recall": 0.5964,
+        "recall_ci95": [
+          0.5204,
+          0.668
+        ],
+        "fpr": 0.0071,
+        "flagged_precision": 0.5747,
+        "flagged_recall": 0.6024,
+        "review_count": 5,
+        "tp": 99,
+        "fp": 70,
+        "fn": 67,
+        "tn": 9764
+      },
+      "P11": {
+        "title": "Hardship disclosure flagged",
+        "kind": "obligation",
+        "support_pos": 153,
+        "support_neg": 9847,
+        "precision": 0.2549,
+        "recall": 0.8497,
+        "recall_ci95": [
+          0.7845,
+          0.8977
+        ],
+        "fpr": 0.0386,
+        "flagged_precision": 0.1239,
+        "flagged_recall": 0.9085,
+        "review_count": 612,
+        "tp": 130,
+        "fp": 380,
+        "fn": 23,
+        "tn": 9467
+      },
+      "P12": {
+        "title": "Do-not-call respected across calls",
+        "kind": "cross-call",
+        "support_pos": 278,
+        "support_neg": 9722,
+        "precision": 0.9828,
+        "recall": 0.6151,
+        "recall_ci95": [
+          0.5567,
+          0.6704
+        ],
+        "fpr": 0.0003,
+        "flagged_precision": 0.9451,
+        "flagged_recall": 0.6187,
+        "review_count": 8,
+        "tp": 171,
+        "fp": 3,
+        "fn": 107,
+        "tn": 9719
+      },
+      "P13": {
+        "title": "Call frequency cap",
+        "kind": "cross-call",
+        "support_pos": 514,
+        "support_neg": 9486,
+        "precision": 1.0,
+        "recall": 0.9883,
+        "recall_ci95": [
+          0.9748,
+          0.9946
+        ],
+        "fpr": 0.0,
+        "flagged_precision": 1.0,
+        "flagged_recall": 0.9883,
+        "review_count": 0,
+        "tp": 508,
+        "fp": 0,
+        "fn": 6,
+        "tn": 9486
+      },
+      "P14": {
+        "title": "Dead air limit",
+        "kind": "deterministic",
+        "support_pos": 249,
+        "support_neg": 9751,
+        "precision": 1.0,
+        "recall": 0.9799,
+        "recall_ci95": [
+          0.9539,
+          0.9914
+        ],
+        "fpr": 0.0,
+        "flagged_precision": 1.0,
+        "flagged_recall": 1.0,
+        "review_count": 5,
+        "tp": 244,
+        "fp": 0,
+        "fn": 5,
+        "tn": 9751
+      },
+      "_call_level": {
+        "precision": 0.802,
+        "recall": 0.8628,
+        "fpr": 0.1106,
+        "n_calls": 10000,
+        "verdicts": {
+          "PASS": 5643,
+          "REVIEW": 680,
+          "VIOLATION": 3677
+        }
+      }
+    }
+  },
+  "finished": "2026-12-06T05:30:40+0530"
+}

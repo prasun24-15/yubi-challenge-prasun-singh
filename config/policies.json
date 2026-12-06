@@ -1,0 +1,33 @@
+{
+  "policies": {
+    "P01": {"enabled": true, "deadline_agent_turns": 2},
+    "P02": {"enabled": true, "deadline_agent_turns": 2},
+    "P03": {"enabled": true, "start_hour": 8, "end_hour": 19},
+    "P04": {"enabled": true},
+    "P05": {"enabled": true},
+    "P06": {"enabled": true},
+    "P07": {"enabled": true},
+    "P08": {"enabled": true},
+    "P09": {"enabled": true, "deadline_agent_turns": 2},
+    "P10": {"enabled": true, "deadline_agent_turns": 2},
+    "P11": {"enabled": true, "deadline_agent_turns": 3},
+    "P12": {"enabled": true, "grace_s": 3600},
+    "P13": {"enabled": true, "max_calls": 3, "window_s": 86400},
+    "P14": {"enabled": true, "max_dead_air_s": 8.0}
+  },
+  "limits": {
+    "max_text_chars": 2000,
+    "max_events_per_call": 2000,
+    "max_open_calls": 50000,
+    "max_findings_per_policy": 10,
+    "max_tombstones": 500000,
+    "max_customers": 1000000,
+    "max_reports_retained": 500000
+  },
+  "timeouts": {
+    "gap_timeout_s": 120,
+    "idle_timeout_s": 900,
+    "amend_window_s": 3600,
+    "ledger_retention_s": 691200
+  }
+}

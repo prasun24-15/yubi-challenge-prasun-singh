@@ -1,0 +1,326 @@
+{
+  "u": {
+    "agent": {
+      "mean_oof_f05": 0.4974,
+      "labels": {
+        "threat": {
+          "t_lo": 0.1949,
+          "t_hi": 0.1997,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.4072,
+          "oof_recall_at_t_hi": 0.5853
+        },
+        "misrepresentation": {
+          "t_lo": 0.3142,
+          "t_hi": 0.3379,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.3358,
+          "oof_recall_at_t_hi": 0.3353
+        },
+        "credential_request": {
+          "t_lo": 0.5365,
+          "t_hi": 0.6248,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.782,
+          "oof_recall_at_t_hi": 0.5547
+        }
+      }
+    },
+    "customer": {
+      "mean_oof_f05": 0.6611,
+      "labels": {
+        "optout": {
+          "t_lo": 0.1767,
+          "t_hi": 0.1952,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.6139,
+          "oof_recall_at_t_hi": 0.9453
+        },
+        "human_request": {
+          "t_lo": 0.585,
+          "t_hi": 0.6594,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.8425,
+          "oof_recall_at_t_hi": 0.6527
+        },
+        "hardship": {
+          "t_lo": 0.5657,
+          "t_hi": 0.6111,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.5617,
+          "oof_recall_at_t_hi": 0.422
+        }
+      }
+    }
+  },
+  "ub": {
+    "agent": {
+      "mean_oof_f05": 0.4929,
+      "labels": {
+        "threat": {
+          "t_lo": 0.1896,
+          "t_hi": 0.19,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.4268,
+          "oof_recall_at_t_hi": 0.5793
+        },
+        "misrepresentation": {
+          "t_lo": 0.3588,
+          "t_hi": 0.4015,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.3881,
+          "oof_recall_at_t_hi": 0.2427
+        },
+        "credential_request": {
+          "t_lo": 0.6808,
+          "t_hi": 0.7326,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.7956,
+          "oof_recall_at_t_hi": 0.4333
+        }
+      }
+    },
+    "customer": {
+      "mean_oof_f05": 0.6679,
+      "labels": {
+        "optout": {
+          "t_lo": 0.8941,
+          "t_hi": 0.9257,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.9815,
+          "oof_recall_at_t_hi": 0.318
+        },
+        "human_request": {
+          "t_lo": 0.5221,
+          "t_hi": 0.7121,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.8616,
+          "oof_recall_at_t_hi": 0.5647
+        },
+        "hardship": {
+          "t_lo": 0.3636,
+          "t_hi": 0.3862,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.557,
+          "oof_recall_at_t_hi": 0.4493
+        }
+      }
+    }
+  },
+  "uc": {
+    "agent": {
+      "mean_oof_f05": 0.5905,
+      "labels": {
+        "threat": {
+          "t_lo": 0.233,
+          "t_hi": 0.2486,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.4774,
+          "oof_recall_at_t_hi": 0.6273
+        },
+        "misrepresentation": {
+          "t_lo": 0.9453,
+          "t_hi": 0.966,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.7671,
+          "oof_recall_at_t_hi": 0.1647
+        },
+        "credential_request": {
+          "t_lo": 0.7274,
+          "t_hi": 0.867,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.9771,
+          "oof_recall_at_t_hi": 0.5127
+        }
+      }
+    },
+    "customer": {
+      "mean_oof_f05": 0.69,
+      "labels": {
+        "optout": {
+          "t_lo": 0.7647,
+          "t_hi": 0.8029,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.719,
+          "oof_recall_at_t_hi": 0.5647
+        },
+        "human_request": {
+          "t_lo": 0.8632,
+          "t_hi": 0.8956,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.8728,
+          "oof_recall_at_t_hi": 0.5533
+        },
+        "hardship": {
+          "t_lo": 0.4545,
+          "t_hi": 0.4573,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.6248,
+          "oof_recall_at_t_hi": 0.5407
+        }
+      }
+    }
+  },
+  "ubc": {
+    "agent": {
+      "mean_oof_f05": 0.5782,
+      "labels": {
+        "threat": {
+          "t_lo": 0.2818,
+          "t_hi": 0.2963,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.4896,
+          "oof_recall_at_t_hi": 0.5327
+        },
+        "misrepresentation": {
+          "t_lo": 0.8855,
+          "t_hi": 0.9135,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.6304,
+          "oof_recall_at_t_hi": 0.174
+        },
+        "credential_request": {
+          "t_lo": 0.578,
+          "t_hi": 0.7318,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.9298,
+          "oof_recall_at_t_hi": 0.5653
+        }
+      }
+    },
+    "customer": {
+      "mean_oof_f05": 0.7009,
+      "labels": {
+        "optout": {
+          "t_lo": 0.7332,
+          "t_hi": 0.7798,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.7288,
+          "oof_recall_at_t_hi": 0.5627
+        },
+        "human_request": {
+          "t_lo": 0.6771,
+          "t_hi": 0.7065,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.8212,
+          "oof_recall_at_t_hi": 0.7193
+        },
+        "hardship": {
+          "t_lo": 0.3442,
+          "t_hi": 0.3872,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.637,
+          "oof_recall_at_t_hi": 0.544
+        }
+      }
+    }
+  },
+  "ubq": {
+    "agent": {
+      "mean_oof_f05": 0.5397,
+      "labels": {
+        "threat": {
+          "t_lo": 0.1724,
+          "t_hi": 0.1806,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.4169,
+          "oof_recall_at_t_hi": 0.6593
+        },
+        "misrepresentation": {
+          "t_lo": 0.8601,
+          "t_hi": 0.9056,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.7224,
+          "oof_recall_at_t_hi": 0.144
+        },
+        "credential_request": {
+          "t_lo": 0.6834,
+          "t_hi": 0.7798,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.8625,
+          "oof_recall_at_t_hi": 0.5353
+        }
+      }
+    },
+    "customer": {
+      "mean_oof_f05": 0.7268,
+      "labels": {
+        "optout": {
+          "t_lo": 0.3738,
+          "t_hi": 0.5327,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.76,
+          "oof_recall_at_t_hi": 0.7707
+        },
+        "human_request": {
+          "t_lo": 0.6093,
+          "t_hi": 0.6477,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.8971,
+          "oof_recall_at_t_hi": 0.7673
+        },
+        "hardship": {
+          "t_lo": 0.5573,
+          "t_hi": 0.5628,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.6271,
+          "oof_recall_at_t_hi": 0.37
+        }
+      }
+    }
+  },
+  "ubcq": {
+    "agent": {
+      "mean_oof_f05": 0.5597,
+      "labels": {
+        "threat": {
+          "t_lo": 0.2359,
+          "t_hi": 0.254,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.423,
+          "oof_recall_at_t_hi": 0.612
+        },
+        "misrepresentation": {
+          "t_lo": 0.9854,
+          "t_hi": 0.9915,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.8531,
+          "oof_recall_at_t_hi": 0.1393
+        },
+        "credential_request": {
+          "t_lo": 0.7915,
+          "t_hi": 0.9114,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.9296,
+          "oof_recall_at_t_hi": 0.528
+        }
+      }
+    },
+    "customer": {
+      "mean_oof_f05": 0.7088,
+      "labels": {
+        "optout": {
+          "t_lo": 0.6923,
+          "t_hi": 0.697,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.734,
+          "oof_recall_at_t_hi": 0.642
+        },
+        "human_request": {
+          "t_lo": 0.7692,
+          "t_hi": 0.8211,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.8843,
+          "oof_recall_at_t_hi": 0.6727
+        },
+        "hardship": {
+          "t_lo": 0.5084,
+          "t_hi": 0.5102,
+          "oof_pos": 1500,
+          "oof_precision_at_t_hi": 0.6154,
+          "oof_recall_at_t_hi": 0.4747
+        }
+      }
+    }
+  }
+}

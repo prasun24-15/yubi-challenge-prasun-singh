@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voxwarden"
+version = "1.0.0"
+description = "Streaming safety & invariant auditor for autonomous voice agents (Yubi Engineering Challenge, Problem 4)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Prasun Singh" }]
+dependencies = []  # runtime is stdlib-only
+
+[project.optional-dependencies]
+# Exact pins + hashes live in requirements-dev.txt
+dev = ["pytest==8.3.3", "hypothesis==6.112.1"]
+
+[project.scripts]
+voxwarden = "voxwarden.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+voxwarden = ["dashboard/static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
